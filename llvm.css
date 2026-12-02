@@ -165,3 +165,29 @@ td {
     width: 150px;
 }
 
+/* Stack the sidebar and content columns on narrow screens. */
+@media screen and (max-width: 720px) {
+  .www_title { font-size: 22pt; }
+
+  table.www_layout,
+  table.www_layout > tbody,
+  table.www_layout > tbody > tr,
+  table.www_layout > tbody > tr > td,
+  table.www_contentgrid,
+  table.www_contentgrid > tbody,
+  table.www_contentgrid > tbody > tr,
+  table.www_contentgrid > tbody > tr > td {
+    display: block;
+    width: auto !important;
+  }
+
+  table.www_layout > tbody > tr > td,
+  table.www_contentgrid > tbody > tr > td {
+    padding: 0 0 1em 0;
+  }
+
+  .www_sidebar a {
+    display: inline-block;
+    padding: 0.25em 0.4em;
+  }
+}
